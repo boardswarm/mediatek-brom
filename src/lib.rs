@@ -313,7 +313,7 @@ impl HwCode {
     /// Get DA address from known hardware codes
     pub fn da_address(&self) -> Option<u32> {
         match self.code {
-            0x8189 => Some(0x2001000),
+            0x1357 | 0x8189 => Some(0x2001000),
             0x8183 | 0x8188 | 0x8195 | 0x8365 => Some(0x201000),
             _ => None,
         }
